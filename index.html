@@ -6,6 +6,23 @@
     <meta name="theme-color" content="#0a0a0d">
     <meta name="color-scheme" content="dark">
 
+    <!-- lang-redirect: send Simplified-Chinese browsers to /zh/ unless a language was chosen -->
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('makeqr-lang');
+          var zh = /^zh(-(cn|sg|my|hans.*))?$/i.test(navigator.language || '');
+          if (pref === 'zh' || (!pref && zh)) {
+            if (document.referrer && document.referrer.indexOf(location.origin) !== 0) {
+              sessionStorage.setItem('makeqr-ref', document.referrer);
+            }
+            location.replace('/zh/' + location.search + location.hash);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- /lang-redirect -->
+
     <meta name="google-adsense-account" content="ca-pub-8257373122503484">
 
     <title>Free QR Code Generator — makeqr.io · No signup, no ads, no watermark</title>
@@ -20,6 +37,7 @@
     <link rel="canonical" href="https://makeqr.io/">
     <link rel="alternate" hreflang="en" href="https://makeqr.io/">
     <link rel="alternate" hreflang="ko" href="https://makeqr.io/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://makeqr.io/zh/">
     <link rel="alternate" hreflang="x-default" href="https://makeqr.io/">
 
     <meta property="og:type" content="website">
@@ -33,6 +51,7 @@
     <meta property="og:image:alt" content="makeqr.io — Free QR Code Generator">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="zh_CN">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Free QR Code Generator — makeqr.io">
@@ -79,7 +98,7 @@
             "availability": "https://schema.org/InStock"
         },
         "isAccessibleForFree": true,
-        "inLanguage": ["en", "ko"],
+        "inLanguage": ["en", "ko", "zh-Hans"],
         "featureList": [
             "URL QR codes",
             "Instagram profile QR codes",
@@ -212,6 +231,10 @@
             </span>
             <span class="brand-name">makeqr<span class="brand-suffix">.io</span></span>
         </a>
+        <nav class="lang" aria-label="Language">
+            <a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>
+            <a href="/zh/" hreflang="zh-Hans" lang="zh-CN" data-lang="zh">中文</a>
+        </nav>
     </header>
 
     <div class="manifesto-strip">

@@ -163,6 +163,24 @@ svg { display: block; flex-shrink: 0; }
 }
 .topbar-link:hover { color: var(--text); background: var(--surface); }
 
+.lang {
+    display: flex; align-items: center; gap: 2px;
+    padding: 3px;
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+}
+.lang a {
+    font-family: var(--font-mono);
+    font-size: 11px; line-height: 1.2;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 5px 10px;
+    border-radius: var(--r-sm);
+    transition: color var(--t-fast), background var(--t-fast);
+}
+.lang a:hover { color: var(--text); }
+.lang a[aria-current="true"] { color: var(--text); background: var(--surface-2); }
+
 
 /* ============================================================
    manifesto strip
@@ -1095,4 +1113,47 @@ ol.content-list li {
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .pulse { animation: none !important; }
+}
+
+
+/* ============================================================
+   Chinese (/zh/) typography
+   Latin faces have no CJK glyphs, so name system CJK fonts, and
+   lift the tiny uppercase-mono label sizes that read fine in
+   Latin but are too small and too widely tracked for Hanzi.
+   ============================================================ */
+
+html:lang(zh) {
+    --font-display: 'Plus Jakarta Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
+    --font-body: 'Plus Jakarta Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
+    --font-mono: 'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', monospace;
+}
+
+html:lang(zh) .hero h1,
+html:lang(zh) .section-title,
+html:lang(zh) .content-title { letter-spacing: 0; }
+
+html:lang(zh) .hero-sub,
+html:lang(zh) .content-block p,
+html:lang(zh) .content-list li,
+html:lang(zh) .faq-body p { line-height: 1.85; }
+
+html:lang(zh) .manifesto { font-size: 12px; letter-spacing: 0.12em; }
+html:lang(zh) .hero-eyebrow { font-size: 12.5px; letter-spacing: 0.12em; }
+html:lang(zh) .type { font-size: 13px; letter-spacing: 0.04em; }
+html:lang(zh) .segmented label span { font-size: 12.5px; letter-spacing: 0.04em; }
+html:lang(zh) .shape { font-size: 12px; letter-spacing: 0.06em; }
+html:lang(zh) .stat-key { font-size: 11.5px; letter-spacing: 0.1em; }
+html:lang(zh) .field-hint,
+html:lang(zh) .stage-hint { font-size: 12.5px; }
+html:lang(zh) .content-block h3 { font-size: 13px; letter-spacing: 0.1em; }
+html:lang(zh) .field-label,
+html:lang(zh) .custom-row-label,
+html:lang(zh) .stage-header,
+html:lang(zh) .export-meta,
+html:lang(zh) .export-or,
+html:lang(zh) .footer-inner { font-size: 12px; letter-spacing: 0.08em; }
+
+@media (max-width: 720px) {
+    html:lang(zh) .manifesto { font-size: 11px; letter-spacing: 0.08em; }
 }

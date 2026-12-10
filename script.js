@@ -143,7 +143,10 @@
         const data = effectivePayload();
         const bytes = new Blob([data]).size;
         document.getElementById('stat-bytes').textContent = `${bytes} B`;
-        document.getElementById('stat-type').textContent = TYPE_LABEL[state.type] || '—';
+        // Use the tab's own label so the stat follows the page language.
+        const tab = document.querySelector(`.type[data-type="${state.type}"] span`);
+        document.getElementById('stat-type').textContent =
+            (tab && tab.textContent.trim()) || TYPE_LABEL[state.type] || '—';
     }
 
     /* ---------- input bindings ---------- */
@@ -261,6 +264,15 @@
     document.querySelectorAll('.export-png button').forEach((btn) => {
         btn.addEventListener('click', () => {
             downloadQR('png', parseInt(btn.dataset.size, 10));
+        });
+    });
+
+    /* ---------- language switch ---------- */
+
+    // Remember an explicit choice so the auto-redirect on "/" respects it.
+    document.querySelectorAll('.lang a[data-lang]').forEach((a) => {
+        a.addEventListener('click', () => {
+            try { localStorage.setItem('makeqr-lang', a.dataset.lang); } catch (e) {}
         });
     });
 
