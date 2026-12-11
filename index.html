@@ -29,7 +29,7 @@
 
     <title>Free QR Code Generator — makeqr.io · No signup, no ads, no watermark</title>
 
-    <meta name="description" content="Free QR code generator with no signup, no ads, and no watermark. Make QR codes for URLs, Wi-Fi, vCard, email, phone, SMS, and locations — entirely in your browser. SVG and PNG download.">
+    <meta name="description" content="Free QR code generator with no signup, no ads, and no watermark. Make QR codes for URLs, Wi-Fi, phone, SMS and text, add a logo, or create an editable QR whose address can be changed after printing. SVG and PNG download.">
     <meta name="keywords" content="qr code generator, free qr code, qr generator, no signup qr, wifi qr code, vcard qr code, url qr code, qr code maker, free qr generator, qrcode, 큐알코드 생성기, 큐알 코드 만들기, 와이파이 큐알, 무료 큐알">
 
     <meta name="author" content="makeqr.io">
@@ -46,7 +46,7 @@
     <meta property="og:url" content="https://makeqr.io/">
     <meta property="og:site_name" content="makeqr.io">
     <meta property="og:title" content="Free QR Code Generator — makeqr.io">
-    <meta property="og:description" content="Free QR codes. No signup. No ads. No watermark. Generated in your browser.">
+    <meta property="og:description" content="Free QR codes with no signup, no ads and no watermark. Add a logo, or make one you can edit after printing.">
     <meta property="og:image" content="https://makeqr.io/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -57,7 +57,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Free QR Code Generator — makeqr.io">
-    <meta name="twitter:description" content="Free QR codes. No signup. No ads. No watermark. Generated in your browser.">
+    <meta name="twitter:description" content="Free QR codes with no signup, no ads and no watermark. Add a logo, or make one you can edit after printing.">
     <meta name="twitter:image" content="https://makeqr.io/og.png">
     <meta name="twitter:image:alt" content="makeqr.io — Free QR Code Generator">
 
@@ -88,7 +88,7 @@
         "name": "makeqr.io",
         "alternateName": "makeqr",
         "url": "https://makeqr.io/",
-        "description": "Free QR code generator with no signup, no ads, and no watermark. Generate QR codes for URLs, text, email, phone numbers, SMS, Wi-Fi, vCard contacts, and locations — entirely in your browser.",
+        "description": "Free QR code generator with no signup, no ads, and no watermark. Make QR codes for URLs, Wi-Fi, phone, SMS and text, add a logo, or create an editable QR whose address can be changed after printing.",
         "applicationCategory": "UtilityApplication",
         "applicationSubCategory": "QR Code Generator",
         "operatingSystem": "Any (browser-based)",
@@ -113,7 +113,8 @@
             "Custom foreground and background colors",
             "Square, rounded, dots, and classy dot patterns",
             "Live preview as you type",
-            "100% browser-based — data never leaves your device",
+            "Center logo",
+            "Editable QR codes: change the address after printing",
             "No signup, no ads, no watermark"
         ]
     }
@@ -126,10 +127,10 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "Are the QR codes really free?",
+                "name": "Is makeqr.io free?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Every feature is free — no signup, no premium tier, and no watermark on the QR codes you download. The SVG and PNG files are yours to use however you'd like, including commercially."
+                    "text": "Regular QR codes are free: no signup and no watermark, and the SVG and PNG files are yours to use, commercially too. Editable QR codes, whose address can be changed after printing, are free for up to 3 codes."
                 }
             },
             {
@@ -137,7 +138,15 @@
                 "name": "Do these QR codes ever expire?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. The QR codes generated here are static — they encode your data directly into the pattern. They will keep working forever, as long as the destination (URL, network, etc.) is still valid."
+                    "text": "No. A regular QR code holds your data in the pattern itself, so it works for as long as the destination does. An editable QR code holds a short makeqr.io address that redirects to yours, and you can change where it leads for one year after creating it."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I change the address after printing?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, with an editable QR code. Turn on “Change the address after printing” under the URL field. The QR then holds a short makeqr.io address, and you can change where it leads from My QR codes without reprinting."
                 }
             },
             {
@@ -153,7 +162,7 @@
                 "name": "Does makeqr.io track me or my QR data?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "The site uses Google Analytics for basic visit metrics, but the QR generation runs entirely in your browser. Your input never reaches any server because there is no server handling the QR data."
+                    "text": "The site uses Google Analytics for basic visit metrics. Regular QR codes are generated in your browser and their content is not sent to us. For an editable QR code we store the address it leads to and count its scans, because that is how it works."
                 }
             },
             {
@@ -166,10 +175,10 @@
             },
             {
                 "@type": "Question",
-                "name": "Can I add a logo or image to the center?",
+                "name": "Can I add a logo to the center?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Logo overlay is on the roadmap. For now, makeqr.io focuses on producing clean, highly-scannable QR codes with custom colors and dot patterns. Adding a center image will arrive in a future update."
+                    "text": "Yes. Choose an image under Logo in the style section and it is placed in the center. Error correction is raised automatically so the code still scans. Test it before printing."
                 }
             },
             {
@@ -240,20 +249,6 @@
         </nav>
     </header>
 
-    <div class="manifesto-strip">
-        <div class="manifesto" aria-label="Site principles">
-            <span class="m-item">Free</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">No signup</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">No ads</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">No watermark</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">Generated in-browser</span>
-        </div>
-    </div>
-
     <main class="main" id="main">
         <header class="hero">
             <span class="hero-eyebrow">
@@ -264,7 +259,7 @@
                 <span class="hero-line-2"><em>That's the whole site.</em></span>
             </h1>
             <p class="hero-sub">
-                Type, choose a type, scan. Everything happens in your browser — there's no server to send your data to. Download as SVG (lossless, infinite zoom) or PNG. Forever free.
+                Pick a type, enter the content, scan. Download as SVG (lossless, infinite zoom) or PNG. Need to change the address after printing? Make it an editable QR.
             </p>
         </header>
 
@@ -499,8 +494,8 @@
             <div class="content-grid">
                 <article class="content-block">
                     <h3>What this is</h3>
-                    <p>makeqr.io is a free QR code generator that runs entirely in your browser. There's no signup, no email collection, no watermark on your downloads, and no ads anywhere on the page. Encode URLs, Instagram profiles, plain text, phone numbers, SMS, and Wi-Fi credentials.</p>
-                    <p>The QR codes generated here are <strong>static</strong> — they encode your data directly into the pattern, so they never expire and they keep working as long as the underlying destination does.</p>
+                    <p>makeqr.io is a free QR code generator. There's no signup, no watermark on your downloads, and no ads on the page. Encode URLs, Instagram profiles, plain text, phone numbers, SMS, and Wi-Fi credentials.</p>
+                    <p>Regular QR codes are <strong>static</strong> — they encode your data directly into the pattern, so they never expire and keep working as long as the destination does. An <strong>editable</strong> QR code holds a short makeqr.io address instead, so you can change where it leads after it's printed.</p>
                 </article>
 
                 <article class="content-block">
@@ -533,7 +528,7 @@
                         <li><strong>Custom colors</strong> — pick any foreground and background to match your brand.</li>
                         <li><strong>Four patterns</strong> — square, rounded, dots, or classy.</li>
                         <li><strong>Live preview</strong> — every keystroke updates the QR instantly.</li>
-                        <li><strong>Privacy-first</strong> — generation runs in your browser; we never see your data.</li>
+                        <li><strong>Center logo</strong> — add your own image; error correction is raised automatically.</li>
                     </ul>
                 </article>
 
@@ -547,15 +542,21 @@
 
             <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-                    <summary itemprop="name">Are the QR codes really free?</summary>
+                    <summary itemprop="name">Is makeqr.io free?</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">Yes. Every feature is free — no signup, no premium tier, and no watermark on the QR codes you download. The SVG and PNG files are yours to use however you'd like, including commercially.</p>
+                        <p itemprop="text">Regular QR codes are free: no signup and no watermark, and the SVG and PNG files are yours to use, commercially too. Editable QR codes, whose address can be changed after printing, are free for up to 3 codes.</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">Do these QR codes ever expire?</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">No. The QR codes generated here are static — they encode your data directly into the pattern. They keep working forever, as long as the destination (URL, network, etc.) is still valid.</p>
+                        <p itemprop="text">No. A regular QR code holds your data in the pattern itself, so it works for as long as the destination does. An editable QR code holds a short makeqr.io address that redirects to yours, and you can change where it leads for one year after creating it.</p>
+                    </div>
+                </details>
+                <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <summary itemprop="name">Can I change the address after printing?</summary>
+                    <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">Yes, with an editable QR code. Turn on “Change the address after printing” under the URL field. The QR then holds a short makeqr.io address, and you can change where it leads from My QR codes without reprinting.</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -567,7 +568,7 @@
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">Does makeqr.io track me or my QR data?</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">The site uses Google Analytics for basic visit metrics, but the QR generation runs entirely in your browser. Your input never reaches any server because there is no server handling the QR data.</p>
+                        <p itemprop="text">The site uses Google Analytics for basic visit metrics. Regular QR codes are generated in your browser and their content is not sent to us. For an editable QR code we store the address it leads to and count its scans, because that is how it works.</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -585,7 +586,7 @@
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">Can I add a logo to the center?</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">Logo overlay is on the roadmap. For now, makeqr.io focuses on producing clean, highly-scannable QR codes with custom colors and dot patterns. Adding a center image will arrive in a future update.</p>
+                        <p itemprop="text">Yes. Choose an image under Logo in the style section and it is placed in the center. Error correction is raised automatically so the code still scans. Test it before printing.</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -605,13 +606,12 @@
                 <span>makeqr.io</span>
             </div>
             <div class="footer-right">
-                <span>Generated locally in your browser</span>
-                <span class="dot" aria-hidden="true">·</span>
                 <span>© 2026</span>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="/site.js"></script>
+    <script src="/script.js"></script>
 </body>
 </html>

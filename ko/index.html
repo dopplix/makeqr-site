@@ -10,7 +10,7 @@
 
     <title>QR코드 만들기 | 무료 QR코드 생성기 makeqr.io</title>
 
-    <meta name="description" content="URL, 인스타그램, 텍스트, 전화, 문자, 와이파이 QR코드 생성, SVG와 PNG 저장, 색과 무늬 변경">
+    <meta name="description" content="URL, 와이파이, 문자, 전화 QR코드 생성, 로고 삽입, 인쇄 후에도 주소를 바꿀 수 있는 QR, SVG와 PNG 저장">
     <meta name="keywords" content="QR코드 생성기, QR코드 만들기, 큐알코드 만들기, 무료 QR코드, 와이파이 QR코드, URL QR코드, 인스타그램 QR코드, QR코드 SVG, makeqr">
 
     <meta name="author" content="makeqr.io">
@@ -27,7 +27,7 @@
     <meta property="og:url" content="https://makeqr.io/ko/">
     <meta property="og:site_name" content="makeqr.io">
     <meta property="og:title" content="QR코드 생성기 | makeqr.io">
-    <meta property="og:description" content="URL, 와이파이, 문자, 전화 QR코드 생성, SVG와 PNG 저장">
+    <meta property="og:description" content="URL, 와이파이, 문자, 전화 QR코드 생성, 로고 삽입, 인쇄 후 주소 변경">
     <meta property="og:image" content="https://makeqr.io/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="QR코드 생성기 | makeqr.io">
-    <meta name="twitter:description" content="URL, 와이파이, 문자, 전화 QR코드 생성, SVG와 PNG 저장">
+    <meta name="twitter:description" content="URL, 와이파이, 문자, 전화 QR코드 생성, 로고 삽입, 인쇄 후 주소 변경">
     <meta name="twitter:image" content="https://makeqr.io/og.png">
     <meta name="twitter:image:alt" content="makeqr.io QR코드 생성기">
 
@@ -77,7 +77,7 @@
         "name": "makeqr.io",
         "alternateName": "makeqr",
         "url": "https://makeqr.io/ko/",
-        "description": "URL, 인스타그램, 텍스트, 전화, 문자, 와이파이 QR코드 생성, SVG와 PNG 저장, 색과 무늬 변경",
+        "description": "URL, 와이파이, 문자, 전화 QR코드 생성, 로고 삽입, 인쇄 후에도 주소를 바꿀 수 있는 QR, SVG와 PNG 저장",
         "applicationCategory": "UtilityApplication",
         "applicationSubCategory": "QR코드 생성기",
         "operatingSystem": "모든 기기 (브라우저)",
@@ -101,7 +101,9 @@
             "PNG 저장: 512, 1024, 2048픽셀",
             "전경색과 배경색 변경",
             "사각, 둥근 모서리, 점, 클래식 네 가지 무늬",
-            "입력과 동시에 미리보기"
+            "입력과 동시에 미리보기",
+            "가운데 로고",
+            "수정 가능한 QR: 인쇄 후 주소 변경"
         ]
     }
     </script>
@@ -113,10 +115,26 @@
         "mainEntity": [
             {
                 "@type": "Question",
+                "name": "무료인가요?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "일반 QR은 무료이고 가입도 필요 없습니다. 수정 가능한 QR은 3개까지 무료입니다."
+                }
+            },
+            {
+                "@type": "Question",
                 "name": "유효 기간이 있나요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "없습니다. 연결한 주소나 네트워크가 살아 있으면 계속 쓸 수 있습니다."
+                    "text": "일반 QR은 없습니다. 연결한 주소나 네트워크가 살아 있으면 계속 쓸 수 있습니다. 수정 가능한 QR은 만든 날부터 1년 동안 주소를 바꿀 수 있습니다."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "인쇄한 뒤에 주소를 바꿀 수 있나요?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "됩니다. 주소 입력칸 아래의 ‘인쇄 후에도 주소 변경’을 켜고 만들면, 나중에 ‘내 QR’에서 연결할 주소를 바꿀 수 있습니다. 다시 인쇄하지 않아도 됩니다."
                 }
             },
             {
@@ -148,7 +166,7 @@
                 "name": "가운데에 로고를 넣을 수 있나요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "아직 안 됩니다. 지금은 색과 무늬만 바꿀 수 있습니다."
+                    "text": "됩니다. 스타일의 로고에서 이미지를 고르면 가운데에 들어갑니다. 인쇄 전에 직접 찍어서 확인해 보세요."
                 }
             },
             {
@@ -458,7 +476,8 @@
                 <article class="content-block">
                     <h3>소개</h3>
                     <p>URL, 인스타그램 프로필, 텍스트, 전화번호, 문자, 와이파이 정보를 QR코드로 변환</p>
-                    <p><strong>정적</strong> QR코드라 유효 기간이 없고, 연결한 대상이 살아 있는 동안 계속 작동</p>
+                    <p>일반 QR은 <strong>정적</strong>이라 유효 기간이 없고, 연결한 대상이 살아 있는 동안 계속 작동</p>
+                    <p><strong>수정 가능한</strong> QR은 makeqr.io 짧은 주소를 담아서, 인쇄한 뒤에도 연결할 주소를 변경 가능</p>
                 </article>
 
                 <article class="content-block">
@@ -490,6 +509,7 @@
                         <li><strong>PNG</strong>: 512, 1024, 2048픽셀 중 선택</li>
                         <li><strong>색상</strong>: 전경색과 배경색을 직접 선택</li>
                         <li><strong>무늬</strong>: 사각, 둥근, 점, 클래식 네 가지</li>
+                        <li><strong>로고</strong>: 가운데에 이미지 삽입</li>
                         <li><strong>미리보기</strong>: 입력하는 대로 바로 반영</li>
                     </ul>
                 </article>
@@ -504,9 +524,21 @@
 
             <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <summary itemprop="name">무료인가요?</summary>
+                    <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">일반 QR은 무료이고 가입도 필요 없습니다. 수정 가능한 QR은 3개까지 무료입니다.</p>
+                    </div>
+                </details>
+                <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">유효 기간이 있나요?</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">없습니다. 연결한 주소나 네트워크가 살아 있으면 계속 쓸 수 있습니다.</p>
+                        <p itemprop="text">일반 QR은 없습니다. 연결한 주소나 네트워크가 살아 있으면 계속 쓸 수 있습니다. 수정 가능한 QR은 만든 날부터 1년 동안 주소를 바꿀 수 있습니다.</p>
+                    </div>
+                </details>
+                <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <summary itemprop="name">인쇄한 뒤에 주소를 바꿀 수 있나요?</summary>
+                    <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">됩니다. 주소 입력칸 아래의 ‘인쇄 후에도 주소 변경’을 켜고 만들면, 나중에 ‘내 QR’에서 연결할 주소를 바꿀 수 있습니다. 다시 인쇄하지 않아도 됩니다.</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -530,7 +562,7 @@
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">가운데에 로고를 넣을 수 있나요?</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">아직 안 됩니다. 지금은 색과 무늬만 바꿀 수 있습니다.</p>
+                        <p itemprop="text">됩니다. 스타일의 로고에서 이미지를 고르면 가운데에 들어갑니다. 인쇄 전에 직접 찍어서 확인해 보세요.</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -555,6 +587,7 @@
         </div>
     </footer>
 
+    <script src="/site.js"></script>
     <script src="/script.js"></script>
 </body>
 </html>

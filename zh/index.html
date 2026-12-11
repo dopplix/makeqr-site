@@ -10,7 +10,7 @@
 
     <title>免费二维码生成器 — makeqr.io · 无需注册、无广告、无水印</title>
 
-    <meta name="description" content="免费在线二维码生成器，无需注册、无广告、无水印。支持网址、文本、电话、短信、Wi-Fi 等二维码，全程在浏览器本地生成，可下载 SVG 和 PNG。">
+    <meta name="description" content="免费在线二维码生成器，无需注册、无广告、无水印。支持网址、文本、电话、短信、Wi-Fi 二维码，可添加 Logo，还可生成打印后仍能修改网址的二维码，可下载 SVG 和 PNG。">
     <meta name="keywords" content="二维码生成器, 免费二维码生成器, 在线二维码生成, 二维码制作, 二维码生成, WiFi二维码, 网址二维码, 链接转二维码, 无水印二维码, 免注册二维码, makeqr">
 
     <meta name="author" content="makeqr.io">
@@ -27,7 +27,7 @@
     <meta property="og:url" content="https://makeqr.io/zh/">
     <meta property="og:site_name" content="makeqr.io">
     <meta property="og:title" content="免费二维码生成器 — makeqr.io">
-    <meta property="og:description" content="免费二维码，无需注册、无广告、无水印，在浏览器本地生成。">
+    <meta property="og:description" content="免费二维码，无需注册、无广告、无水印。可添加 Logo，也可生成打印后仍能修改网址的二维码。">
     <meta property="og:image" content="https://makeqr.io/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -37,7 +37,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="免费二维码生成器 — makeqr.io">
-    <meta name="twitter:description" content="免费二维码，无需注册、无广告、无水印，在浏览器本地生成。">
+    <meta name="twitter:description" content="免费二维码，无需注册、无广告、无水印。可添加 Logo，也可生成打印后仍能修改网址的二维码。">
     <meta name="twitter:image" content="https://makeqr.io/og.png">
     <meta name="twitter:image:alt" content="makeqr.io — 免费二维码生成器">
 
@@ -75,7 +75,7 @@
         "name": "makeqr.io",
         "alternateName": "makeqr",
         "url": "https://makeqr.io/zh/",
-        "description": "免费在线二维码生成器，无需注册、无广告、无水印。支持网址、文本、电话、短信、Wi-Fi 等二维码，全程在浏览器本地生成，可下载 SVG 和 PNG。",
+        "description": "免费在线二维码生成器，无需注册、无广告、无水印。支持网址、文本、电话、短信、Wi-Fi 二维码，可添加 Logo，还可生成打印后仍能修改网址的二维码，可下载 SVG 和 PNG。",
         "applicationCategory": "UtilityApplication",
         "applicationSubCategory": "二维码生成器",
         "operatingSystem": "任意（基于浏览器）",
@@ -100,7 +100,8 @@
             "自定义前景色和背景色",
             "方形、圆角、圆点、雅致四种图案",
             "输入时实时预览",
-            "完全在浏览器中运行，数据不离开你的设备",
+            "中央 Logo",
+            "可修改二维码：打印后仍可修改网址",
             "无需注册、无广告、无水印"
         ]
     }
@@ -113,10 +114,10 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "这些二维码真的免费吗？",
+                "name": "makeqr.io 免费吗？",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "是的，所有功能都免费：无需注册，没有付费版，下载的二维码也没有水印。SVG 和 PNG 文件完全归你使用，包括商业用途。"
+                    "text": "普通二维码免费：无需注册，没有水印，SVG 和 PNG 文件可自由使用，包括商业用途。打印后仍可修改网址的“可修改二维码”，最多可免费生成 3 个。"
                 }
             },
             {
@@ -124,7 +125,15 @@
                 "name": "二维码会过期吗？",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "不会。这里生成的是静态二维码，数据直接编码在图案中。只要目标内容（网址、网络等）仍然有效，二维码就可以一直使用。"
+                    "text": "不会。普通二维码把数据直接编码在图案中，只要目标内容仍然有效就能一直使用。可修改二维码保存的是 makeqr.io 短网址，由它跳转到你的网址；生成后一年内可以修改跳转地址。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "打印后还能修改网址吗？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以，使用可修改二维码即可。在网址输入框下方打开“打印后仍可修改网址”，二维码中保存的就是 makeqr.io 短网址，之后可在“我的二维码”中修改跳转地址，无需重新打印。"
                 }
             },
             {
@@ -140,7 +149,7 @@
                 "name": "makeqr.io 会追踪我或我的二维码内容吗？",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "本站使用 Google Analytics 统计基本的访问数据，但二维码完全在你的浏览器中生成。没有任何服务器处理二维码数据，所以你输入的内容不会被上传。"
+                    "text": "本站使用 Google Analytics 统计基本的访问数据。普通二维码在你的浏览器中生成，内容不会发送给我们。可修改二维码需要由我们保存跳转地址并统计扫码次数，这是它的工作方式。"
                 }
             },
             {
@@ -164,7 +173,7 @@
                 "name": "可以在中间加 Logo 吗？",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Logo 功能已在计划中。目前 makeqr.io 专注于生成干净、易扫描的二维码，并支持自定义颜色和图案。中心图片功能会在后续更新中推出。"
+                    "text": "可以。在样式中的 Logo 一栏选择图片，它会显示在二维码中央。容错级别会自动提高以保证可识别，印刷前请先扫码测试。"
                 }
             },
             {
@@ -228,20 +237,6 @@
         </nav>
     </header>
 
-    <div class="manifesto-strip">
-        <div class="manifesto" aria-label="本站承诺">
-            <span class="m-item">免费</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">无需注册</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">无广告</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">无水印</span>
-            <span class="m-sep" aria-hidden="true">▢</span>
-            <span class="m-item">浏览器本地生成</span>
-        </div>
-    </div>
-
     <main class="main" id="main">
         <header class="hero">
             <span class="hero-eyebrow">
@@ -252,7 +247,7 @@
                 <span class="hero-line-2"><em>只做这一件事。</em></span>
             </h1>
             <p class="hero-sub">
-                选择类型，输入内容，扫码即用。全部在你的浏览器里完成，没有服务器会收到你的数据。可下载 SVG（无损矢量，任意放大）或 PNG。永久免费。
+                选择类型，输入内容，扫码即用。可下载 SVG（无损矢量，任意放大）或 PNG。打印后还想改网址？生成可修改的二维码即可。
             </p>
         </header>
 
@@ -487,8 +482,8 @@
             <div class="content-grid">
                 <article class="content-block">
                     <h3>这是什么</h3>
-                    <p>makeqr.io 是一款免费的二维码生成器，完全在你的浏览器中运行。无需注册，不收集邮箱，下载的二维码没有水印，页面上也没有任何广告。支持网址、Instagram 主页、纯文本、电话号码、短信和 Wi-Fi 信息。</p>
-                    <p>这里生成的都是<strong>静态</strong>二维码：数据直接编码在图案里，所以永不过期，只要目标内容还在，二维码就一直有效。</p>
+                    <p>makeqr.io 是一款免费的二维码生成器。无需注册，下载的二维码没有水印，页面上也没有广告。支持网址、Instagram 主页、纯文本、电话号码、短信和 Wi-Fi 信息。</p>
+                    <p>普通二维码是<strong>静态</strong>的：数据直接编码在图案里，所以永不过期，只要目标内容还在就一直有效。<strong>可修改</strong>二维码保存的是 makeqr.io 短网址，因此打印之后仍可修改跳转地址。</p>
                 </article>
 
                 <article class="content-block">
@@ -521,7 +516,7 @@
                         <li><strong>自定义颜色</strong>：前景色和背景色随意搭配，贴合品牌风格。</li>
                         <li><strong>四种图案</strong>：方形、圆角、圆点、雅致。</li>
                         <li><strong>实时预览</strong>：每次输入，二维码立即更新。</li>
-                        <li><strong>隐私优先</strong>：生成过程全在浏览器内完成，我们看不到你的数据。</li>
+                        <li><strong>中央 Logo</strong>：可添加自己的图片，容错级别会自动提高。</li>
                     </ul>
                 </article>
 
@@ -535,15 +530,21 @@
 
             <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-                    <summary itemprop="name">这些二维码真的免费吗？</summary>
+                    <summary itemprop="name">makeqr.io 免费吗？</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">是的，所有功能都免费：无需注册，没有付费版，下载的二维码也没有水印。SVG 和 PNG 文件完全归你使用，包括商业用途。</p>
+                        <p itemprop="text">普通二维码免费：无需注册，没有水印，SVG 和 PNG 文件可自由使用，包括商业用途。打印后仍可修改网址的“可修改二维码”，最多可免费生成 3 个。</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">二维码会过期吗？</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">不会。这里生成的是静态二维码，数据直接编码在图案中。只要目标内容（网址、网络等）仍然有效，二维码就可以一直使用。</p>
+                        <p itemprop="text">不会。普通二维码把数据直接编码在图案中，只要目标内容仍然有效就能一直使用。可修改二维码保存的是 makeqr.io 短网址，由它跳转到你的网址；生成后一年内可以修改跳转地址。</p>
+                    </div>
+                </details>
+                <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                    <summary itemprop="name">打印后还能修改网址吗？</summary>
+                    <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">可以，使用可修改二维码即可。在网址输入框下方打开“打印后仍可修改网址”，二维码中保存的就是 makeqr.io 短网址，之后可在“我的二维码”中修改跳转地址，无需重新打印。</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -555,7 +556,7 @@
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">makeqr.io 会追踪我或我的二维码内容吗？</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">本站使用 Google Analytics 统计基本的访问数据，但二维码完全在你的浏览器中生成。没有任何服务器处理二维码数据，所以你输入的内容不会被上传。</p>
+                        <p itemprop="text">本站使用 Google Analytics 统计基本的访问数据。普通二维码在你的浏览器中生成，内容不会发送给我们。可修改二维码需要由我们保存跳转地址并统计扫码次数，这是它的工作方式。</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -573,7 +574,7 @@
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
                     <summary itemprop="name">可以在中间加 Logo 吗？</summary>
                     <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                        <p itemprop="text">Logo 功能已在计划中。目前 makeqr.io 专注于生成干净、易扫描的二维码，并支持自定义颜色和图案。中心图片功能会在后续更新中推出。</p>
+                        <p itemprop="text">可以。在样式中的 Logo 一栏选择图片，它会显示在二维码中央。容错级别会自动提高以保证可识别，印刷前请先扫码测试。</p>
                     </div>
                 </details>
                 <details class="faq" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -593,13 +594,12 @@
                 <span>makeqr.io</span>
             </div>
             <div class="footer-right">
-                <span>在浏览器本地生成</span>
-                <span class="dot" aria-hidden="true">·</span>
                 <span>© 2026</span>
             </div>
         </div>
     </footer>
 
+    <script src="/site.js"></script>
     <script src="/script.js"></script>
 </body>
 </html>
