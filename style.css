@@ -1181,6 +1181,7 @@ html:lang(ko) {
     word-break: keep-all;
     overflow-wrap: break-word;
     text-wrap: pretty;
+    --strip-h: 0px; /* the Korean page has no strip under the top bar */
 }
 
 html:lang(ko) .hero h1,
