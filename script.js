@@ -255,6 +255,13 @@
             a.click();
             a.remove();
             setTimeout(() => URL.revokeObjectURL(url), 1500);
+            if (typeof gtag === 'function') {
+                gtag('event', 'qr_downloaded', {
+                    qr_type: state.type,
+                    file_format: format,
+                    file_size: size || 0,
+                });
+            }
         } catch (err) {
             console.error('Export failed:', err);
         }
