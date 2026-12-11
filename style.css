@@ -1124,9 +1124,15 @@ ol.content-list li {
    ============================================================ */
 
 html:lang(zh) {
-    --font-display: 'Plus Jakarta Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
-    --font-body: 'Plus Jakarta Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
-    --font-mono: 'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', monospace;
+    /* The stack large Chinese sites use: the device's own UI font for both Hanzi
+       and Latin, so digits and letters match the weight of the characters. */
+    --font-cjk: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'HarmonyOS Sans SC', 'MiSans', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
+    --font-display: var(--font-cjk);
+    --font-body: var(--font-cjk);
+    --font-mono: var(--font-cjk);
+    --font-latin-mono: 'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    text-wrap: pretty;
+    line-break: strict;
 }
 
 html:lang(zh) .hero h1,
@@ -1166,10 +1172,15 @@ html:lang(zh) .footer-inner { font-size: 12px; letter-spacing: 0.08em; }
    ============================================================ */
 
 html:lang(ko) {
-    --font-display: 'Plus Jakarta Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
-    --font-body: 'Plus Jakarta Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
-    --font-mono: 'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', monospace;
+    /* Pretendard carries matching Latin and digits, so the whole page uses it. */
+    --font-cjk: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
+    --font-display: var(--font-cjk);
+    --font-body: var(--font-cjk);
+    --font-mono: var(--font-cjk);
+    --font-latin-mono: 'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
     word-break: keep-all;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
 }
 
 html:lang(ko) .hero h1,
@@ -1200,3 +1211,62 @@ html:lang(ko) .footer-inner { font-size: 12px; letter-spacing: 0.02em; }
 @media (max-width: 720px) {
     html:lang(ko) .manifesto { font-size: 11px; letter-spacing: 0.04em; }
 }
+
+
+/* ============================================================
+   Korean and Chinese: shared details
+   Labels drop the monospace face (its wide word spaces break up
+   Hangul and Hanzi); Latin-only bits keep it.
+   ============================================================ */
+
+html:is(:lang(ko), :lang(zh)) :is(.brand-name, .lang a, .section-num, .content-num, .stat-value, .export-format, .export-png button, .field-input, code) {
+    font-family: var(--font-latin-mono);
+}
+html:is(:lang(ko), :lang(zh)) textarea.field-input,
+html:is(:lang(ko), :lang(zh)) .lang a:is([lang="ko"], [lang="zh-CN"]) { font-family: var(--font-cjk); }
+html:is(:lang(ko), :lang(zh)) .lang a:is([lang="ko"], [lang="zh-CN"]) { font-size: 12px; letter-spacing: 0; }
+
+html:is(:lang(ko), :lang(zh)) :is(.hero h1, .section-title, .content-title, .faq summary) { text-wrap: balance; }
+html:is(:lang(ko), :lang(zh)) .stat-value { font-variant-numeric: tabular-nums; }
+
+html:lang(ko) .hero h1 { letter-spacing: -0.02em; font-weight: 600; }
+html:lang(ko) .hero-line-2 { letter-spacing: -0.01em; }
+html:lang(ko) .content-block p,
+html:lang(ko) .content-list li,
+html:lang(ko) .faq-body p { letter-spacing: -0.005em; }
+html:lang(ko) .manifesto,
+html:lang(ko) .hero-eyebrow { letter-spacing: 0.02em; }
+html:lang(ko) .field-label,
+html:lang(ko) .custom-row-label,
+html:lang(ko) .stage-header,
+html:lang(ko) .export-meta,
+html:lang(ko) .export-or,
+html:lang(ko) .stat-key,
+html:lang(ko) .content-block h3,
+html:lang(ko) .footer-inner { letter-spacing: 0; }
+html:lang(ko) .field-label,
+html:lang(ko) .custom-row-label,
+html:lang(ko) .stage-header,
+html:lang(ko) .export-meta,
+html:lang(ko) .export-or { font-size: 13px; }
+html:lang(ko) .content-block h3 { font-size: 14px; font-weight: 600; }
+html:lang(ko) .field-hint,
+html:lang(ko) .stage-hint { font-size: 13px; }
+
+html:lang(zh) .field-label,
+html:lang(zh) .custom-row-label,
+html:lang(zh) .stage-header,
+html:lang(zh) .export-meta,
+html:lang(zh) .export-or,
+html:lang(zh) .footer-inner { font-size: 13px; letter-spacing: 0.02em; }
+html:lang(zh) .manifesto,
+html:lang(zh) .hero-eyebrow { letter-spacing: 0.06em; }
+html:lang(zh) .stat-key,
+html:lang(zh) .content-block h3 { letter-spacing: 0.04em; }
+html:lang(zh) .content-block h3 { font-size: 14px; font-weight: 600; }
+html:lang(zh) .hero h1 { font-weight: 600; letter-spacing: 0.01em; }
+html:lang(zh) .field-hint,
+html:lang(zh) .stage-hint { font-size: 13px; }
+
+/* Short list lines and hints: split evenly so a line never ends in one or two stray characters. */
+html:is(:lang(ko), :lang(zh)) :is(.content-list li, .field-hint, .stage-hint, .faq-body p) { text-wrap: balance; }
