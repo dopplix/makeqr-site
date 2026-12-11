@@ -6,17 +6,19 @@
     <meta name="theme-color" content="#0a0a0d">
     <meta name="color-scheme" content="dark">
 
-    <!-- lang-redirect: send Simplified-Chinese browsers to /zh/ unless a language was chosen -->
+    <!-- lang-redirect: send Korean and Simplified-Chinese browsers to /ko/ or /zh/ unless a language was chosen -->
     <script>
       (function () {
         try {
           var pref = localStorage.getItem('makeqr-lang');
           var zh = /^zh(-(cn|sg|my|hans.*))?$/i.test(navigator.language || '');
-          if (pref === 'zh' || (!pref && zh)) {
+          var ko = /^ko\b/i.test(navigator.language || '');
+          var to = pref === 'zh' || (!pref && zh) ? '/zh/' : pref === 'ko' || (!pref && ko) ? '/ko/' : '';
+          if (to) {
             if (document.referrer && document.referrer.indexOf(location.origin) !== 0) {
               sessionStorage.setItem('makeqr-ref', document.referrer);
             }
-            location.replace('/zh/' + location.search + location.hash);
+            location.replace(to + location.search + location.hash);
           }
         } catch (e) {}
       })();
@@ -36,7 +38,7 @@
 
     <link rel="canonical" href="https://makeqr.io/">
     <link rel="alternate" hreflang="en" href="https://makeqr.io/">
-    <link rel="alternate" hreflang="ko" href="https://makeqr.io/">
+    <link rel="alternate" hreflang="ko" href="https://makeqr.io/ko/">
     <link rel="alternate" hreflang="zh-Hans" href="https://makeqr.io/zh/">
     <link rel="alternate" hreflang="x-default" href="https://makeqr.io/">
 
@@ -233,6 +235,7 @@
         </a>
         <nav class="lang" aria-label="Language">
             <a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>
+            <a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
             <a href="/zh/" hreflang="zh-Hans" lang="zh-CN" data-lang="zh">中文</a>
         </nav>
     </header>
